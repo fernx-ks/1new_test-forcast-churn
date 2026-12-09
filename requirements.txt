@@ -1,5 +1,5 @@
 streamlit
 plotly
 pandas
-scikit-learn==x.y.z
+scikit-learn==1.6.1
 joblib
